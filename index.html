@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rahul Reddy | Full-Stack Developer with AI skills</title>
+  <meta name="description" content="Full-stack developer with AI skills and a business-analyst background. I build web apps, AI agents and embeddings-powered search. Projects, work history, certifications and contact.">
+
+  <!-- for the link preview on WhatsApp / LinkedIn. these don't come from data.js so update them by hand -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rahul Reddy | Full-Stack Developer with AI skills">
+  <meta property="og:description" content="Full-stack developer with AI skills and a business-analyst background. I build web apps, AI agents and embeddings-powered search. Projects, work history, certifications and contact.">
+  <!-- TODO: add a preview image (1200x630) once the site is live, it needs the full url:
+  <meta property="og:image" content="https://your-site.vercel.app/assets/og-image.jpg"> -->
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#ebeae5">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top" data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- header, hero and footer are filled in by main.js -->
+  <header id="site-header" class="site-header"></header>
+
+  <div id="layout" class="layout">
+    <section id="hero" class="hero" aria-label="Introduction"></section>
+
+    <main id="main" class="main">
+
+      <!-- About -->
+      <section id="about" class="section section-about">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-kicker"><span class="section-label">About</span></p>
+            <h2 class="section-title">Full-Stack Developer | Bridging Business and Technology</h2>
+          </header>
+          <div class="section-body">
+            <div class="about-grid">
+              <div id="about-text" class="about-text"></div>
+              <ul id="stats" class="stats"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Expertise -->
+      <section id="expertise" class="section section-expertise">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-kicker"><span class="section-label">Expertise</span></p>
+            <h2 class="section-title">I speak business, code and AI.</h2>
+            <p class="section-lead">I combine  full-stack development, business analysis, and purposeful AI integration to solve real-world problems and drive business growth</p>
+          </header>
+          <div class="section-body">
+            <div id="expertise-grid" class="expertise-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work -->
+      <section id="work" class="section section-work">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-kicker"><span class="section-label">Work</span></p>
+            <h2 class="section-title">Where I've worked</h2>
+            <p class="section-lead">Recent roles across engineering and analysis.</p>
+          </header>
+          <div class="section-body">
+            <!-- only the latest 2 jobs here, work.html has all of them -->
+            <ol id="experience-list" class="timeline experience-list" data-limit="2"></ol>
+            <p class="section-more"><a class="link-arrow" href="work.html">Full work history<svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section section-projects">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-kicker"><span class="section-label">Projects</span></p>
+            <h2 class="section-title">Selected projects</h2>
+            <p class="section-lead">From simple interfaces to full-stack applications, each project reflects my growth as a developer.</p>
+          </header>
+          <div class="section-body">
+            <!-- up to 3 projects, the featured ones if any are marked featured -->
+            <ul id="project-list" class="project-grid" data-featured="true" data-limit="3"></ul>
+            <p class="section-more"><a class="link-arrow" href="projects.html">All projects<svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section id="certifications" class="section section-certifications">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-kicker"><span class="section-label">Certifications</span></p>
+            <h2 class="section-title">Learning I can prove</h2>
+            <p class="section-lead">Continuous learning. Recognised certifications. Practical skills.</p>
+          </header>
+          <div class="section-body">
+            <ul id="certification-list" class="cert-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section section-education">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-kicker"><span class="section-label">Education</span></p>
+            <h2 class="section-title">Education</h2>
+          </header>
+          <div class="section-body">
+            <ol id="education-list" class="timeline education-list"></ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section section-contact">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-kicker"><span class="section-label">Contact</span></p>
+            <h2 class="section-title">Let's build something useful.</h2>
+            <p class="section-lead">Hiring, freelancing or just want to talk shop? Pick whatever is easiest for you.</p>
+          </header>
+          <div class="section-body">
+            <div class="contact-grid">
+              <ul id="contact-list" class="contact-list"></ul>
+              <form id="contact-form" class="contact-form">
+                <div class="form-row">
+                  <label class="form-field">
+                    <span class="form-label">Name</span>
+                    <input class="form-input" type="text" name="name" autocomplete="name" required>
+                  </label>
+                  <label class="form-field">
+                    <span class="form-label">Email</span>
+                    <input class="form-input" type="email" name="email" autocomplete="email" required>
+                  </label>
+                </div>
+                <label class="form-field">
+                  <span class="form-label">What are you working on?</span>
+                  <textarea class="form-input form-textarea" name="message" rows="5" required></textarea>
+                </label>
+                <button class="btn btn-primary form-submit" type="submit">Send message<svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg></button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
