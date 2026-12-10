@@ -4,7 +4,7 @@
 
 const portfolio = {
   profile: {
-    name: "Rahul Reddy",
+    name: "Rahul Reddy Marreddy",
     initials: "RR",
     // with 2 roles they show as "Role x Role"
     roles: ["Full-Stack Developer with AI skills"],
